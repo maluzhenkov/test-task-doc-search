@@ -1,0 +1,33 @@
+.caption {
+  margin-bottom: 14px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.text-base {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.dark .text-base {
+  color: var(--color-light);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+}
+
+.dark .text-secondary {
+  color: var(--color-gray);
+}
+
+.text-danger {
+  color: var(--color-danger);
+}
+
+.text-truncate {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

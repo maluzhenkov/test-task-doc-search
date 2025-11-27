@@ -1,0 +1,23 @@
+:root {
+  --color-secondary: #6c757d;
+  --color-accent: #0d6efd;
+  --color-text: #212529;
+  --color-info: #0d6efd;
+  --color-danger: #dc3545;
+  --color-gray: #dee2e6;
+  --color-gray-200: #e9ecef;
+  --color-light: #f8f9fa;
+}
+
+$breakpoint-phone-small: 320px;
+$breakpoint-phone-medium: 360px;
+$breakpoint-phone-large: 412px;
+$breakpoint-tablet-small: 600px;
+$breakpoint-tablet-medium: 768px;
+$breakpoint-tablet-large: 1024px;
+$breakpoint-laptop-small: 1280px;
+$breakpoint-laptop-medium: 1366px;
+$breakpoint-laptop-large: 1600px;
+$breakpoint-desktop: 1920px;
+$breakpoint-desktop-2k: 2560px;
+$breakpoint-desktop-4k: 3840px;

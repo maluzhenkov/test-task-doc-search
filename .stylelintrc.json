@@ -1,0 +1,25 @@
+{
+  "extends": [
+    "stylelint-config-standard-scss",
+    "stylelint-config-recommended-vue",
+     "stylelint-config-recess-order"
+  ],
+  "plugins": [
+    "stylelint-order"
+  ],
+  "rules": {
+    "selector-class-pattern": null,
+    "scss/at-import-partial-extension": null,
+    "scss/at-import-no-partial-leading-underscore": null,
+    "no-empty-source": null,
+    "at-rule-no-unknown": null,
+    "scss/at-rule-no-unknown": true,
+    "media-query-no-invalid": null
+  },
+  "ignoreFiles": [
+    "**/*.js",
+    "**/*.ts",
+    "node_modules/**",
+    "dist/**"
+  ]
+}
