@@ -10,7 +10,7 @@
       <div class="document-preview__actions">
         <BaseButton
           variant="info"
-          @click="download(document.name, document.description)"
+          @click="onDownload(document.name, document.description)"
         >
           Скачать
         </BaseButton>
@@ -35,15 +35,15 @@
 
 <script setup lang="ts">
 import BaseButton from "@/components/base/base-button.vue";
+import { downloadTextFile } from "@/functions";
 import { useStoreDocument } from "@/store/document.store";
 import { storeToRefs } from "pinia";
-import { downloadTextFile } from "@/functions";
 
 const documentStore = useStoreDocument();
 
 const { current: document } = storeToRefs(documentStore);
 
-async function download(name: string, content: string) {
+async function onDownload(name: string, content: string) {
   await downloadTextFile(`${name}.txt`, `${name}\n\n${content}`);
 }
 </script>
